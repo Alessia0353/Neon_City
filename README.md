@@ -2,6 +2,18 @@
 
 Built on the "OpenGL Project Core" starter (same classes, same structure).
 
+![Neon boulevard in the rain](screenshots/boulevard_hands.jpg)
+
+| Wet street reflections | Holographic koi |
+|---|---|
+| ![Wet reflections](screenshots/wet_reflections.jpg) | ![Hologram koi](screenshots/hologram_koi.jpg) |
+| **Solid statue mode** | **Wrist computer** |
+| ![Statue](screenshots/statue_solid.jpg) | ![Wrist computer](screenshots/wrist_computer.jpg) |
+| **Car driving down the street** | **Wireframe mode** |
+| ![Car](screenshots/car.jpg) | ![Wireframe](screenshots/wireframe.jpg) |
+| **Effects off: no rain, fog or bloom** | **No bloom, no colour filter** |
+| ![No rain fog bloom](screenshots/no_rain_fog_bloom.jpg) | ![No bloom no filter](screenshots/no_bloom_no_filter.jpg) |
+
 ## Build
 * Visual Studio 2022: open `NeonRain.sln`, choose `x64` + `Debug` or `Release`, press F5.
   GLEW, GLFW and GLM are bundled in `dependencies/` (64-bit), nothing else to install.
