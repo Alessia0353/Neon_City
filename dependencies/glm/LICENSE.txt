@@ -1,0 +1,2 @@
+GLM (OpenGL Mathematics) 1.0.1 - https://github.com/g-truc/glm
+Distributed under the MIT License / Happy Bunny License. See https://github.com/g-truc/glm/blob/master/copying.txt

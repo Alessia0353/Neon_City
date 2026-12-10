@@ -1,0 +1,7 @@
+newmtl koi
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.6 0.6 0.6
+Ns 64
+map_Kd koi_diff.png
+map_Ks koi_spec.png
